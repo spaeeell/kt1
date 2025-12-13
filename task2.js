@@ -1,13 +1,13 @@
 let temp = 25;
 let weather = "clear";
-let after;
+let activity;
 
 if (temp >= 25 && weather === "clear") {
-    after = "golf";
+    activity  = "golf";
 } else if ((temp >= 10 && temp <= 24) || weather === "cloudy") {
-    after = "bowling";
+    activity  = "bowling";
 } else {
-    after = "hiking";
+    activity  = "hiking";
 }
 
-console.log(after);
+console.log(activity);
